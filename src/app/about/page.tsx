@@ -36,8 +36,7 @@ export default function AboutPage(): ReactElement {
     <main id="main-content" className="page-shell">
       <section className="py-20 md:py-28">
         <div className="container">
-          <p className="section-eyebrow">About</p>
-          <h1 className="mt-6 display-1 max-w-3xl text-balance">
+          <h1 className="display-1 max-w-3xl text-balance">
             A software studio in Addis Ababa.
           </h1>
           <p className="body-lead mt-10 max-w-2xl">
@@ -48,8 +47,7 @@ export default function AboutPage(): ReactElement {
 
       <section className="border-t border-white/10 py-24 md:py-28">
         <div className="container">
-          <p className="section-eyebrow">Principles</p>
-          <h2 className="mt-6 display-2 max-w-3xl text-balance">
+          <h2 className="display-2 max-w-3xl text-balance">
             How we work.
           </h2>
 
@@ -71,7 +69,7 @@ export default function AboutPage(): ReactElement {
       <CTASection
         title="Work with us."
         primaryHref="/schedule"
-        primaryButtonText="Schedule a call"
+        primaryButtonText="Request a call"
       />
     </main>
   );

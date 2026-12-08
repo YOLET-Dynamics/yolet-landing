@@ -3,9 +3,9 @@ import type { ReactElement } from "react";
 import { ScheduleForm } from "@/components/schedule-form";
 
 export const metadata: Metadata = {
-  title: "Schedule a call",
+  title: "Request a call",
   description:
-    "Share the basics and we'll get back to you with the next step.",
+    "Tell us about your project and we’ll reply to arrange a time to talk.",
   alternates: {
     canonical: "/schedule",
   },
@@ -13,15 +13,12 @@ export const metadata: Metadata = {
 
 export default function SchedulePage(): ReactElement {
   return (
-    <main id="main-content" className="page-shell">
+    <main id="main-content" className="page-shell bg-background">
       <section className="py-16 md:py-24">
         <div className="container">
-          <p className="section-eyebrow">Schedule a call</p>
-          <h1 className="mt-6 display-2 max-w-2xl text-balance">
-            Tell us what you need.
-          </h1>
+          <h1 className="display-2 max-w-2xl text-balance">Request a call</h1>
           <p className="body-lead mt-6 max-w-2xl">
-            Share the basics. We'll reply with the next step, not a generic pitch.
+            Tell us about your project and we&rsquo;ll reply to arrange a time to talk.
           </p>
 
           <div className="mt-12 max-w-2xl">
