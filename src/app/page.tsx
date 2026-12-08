@@ -93,24 +93,12 @@ export default function Home(): ReactElement {
       <main id="main-content" className="page-shell">
         <HeroSection />
 
-        <section className="border-t border-white/10 py-24 md:py-32">
-          <div className="container">
-            <p className="section-eyebrow">What we do</p>
-            <p className="mt-6 max-w-3xl text-balance text-2xl leading-[1.4] text-white/85 md:text-[1.75rem] md:leading-[1.4]">
-              We partner with organizations to design and build the software their teams rely on — operational systems, products, and the work that ties them together.
-            </p>
-          </div>
-        </section>
-
         <section
           id="services"
           className="scroll-mt-24 border-t border-white/10 py-24 md:py-32"
         >
           <div className="container">
-            <p className="section-eyebrow">Services</p>
-            <h2 className="mt-6 display-2 max-w-3xl text-balance">
-              What we build.
-            </h2>
+            <h2 className="display-2">Services</h2>
 
             <div className="mt-16">
               {services.map((service, index) => (
@@ -148,7 +136,7 @@ export default function Home(): ReactElement {
           title="Have a project in mind?"
           description="Tell us about it. We'll reply with the next step."
           primaryHref="/schedule"
-          primaryButtonText="Schedule a call"
+          primaryButtonText="Request a call"
         />
       </main>
     </>

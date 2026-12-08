@@ -28,7 +28,7 @@ export default function HeroSection(): ReactElement {
         </p>
         <div className="mt-10">
           <Button asChild size="lg">
-            <Link href="/schedule">Schedule a call</Link>
+            <Link href="/schedule">Request a call</Link>
           </Button>
         </div>
       </div>
